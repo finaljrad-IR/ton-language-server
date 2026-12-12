@@ -47,5 +47,9 @@
         "start": "tree-sitter playground",
         "test": "node --test bindings/node/*_test.js"
     },
-    "packageManager": "yarn@4.6.0"
+    "packageManager": "yarn@4.6.0",
+    "resolutions": {
+        "minimatch@npm:^9.0.4": "https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz",
+        "tar@npm:^7.4.3": "https://patch.socket.dev/patch/npm/tar/7.4.3/a4904d5d-fd7a-4650-b4f8-052cf60365f0/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz"
+    }
 }

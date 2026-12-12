@@ -396,12 +396,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^9.0.4":
+"minimatch@https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz":
   version: 9.0.5
-  resolution: "minimatch@npm:9.0.5"
+  resolution: "minimatch@https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz"
   dependencies:
     brace-expansion: "npm:^2.0.1"
-  checksum: 10c0/de96cf5e35bdf0eab3e2c853522f98ffbe9a36c37797778d2665231ec1f20a9447a7e567cb640901f89e4daaa95ae5d70c65a9e8aa2bb0019b6facbc3c0575ed
+  checksum: 10c0/43b9d215f0f53fc048accfdf5f3d3eb8bbd1bd820ad8202264247e9fb4aba12d82cdec30048911398ec5256f692716e0bc9928b609b54672b27fde19e241ac83
   languageName: node
   linkType: hard
 
@@ -745,9 +745,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.4.3":
+"tar@https://patch.socket.dev/patch/npm/tar/7.4.3/a4904d5d-fd7a-4650-b4f8-052cf60365f0/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz":
   version: 7.4.3
-  resolution: "tar@npm:7.4.3"
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.4.3/a4904d5d-fd7a-4650-b4f8-052cf60365f0/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
@@ -755,7 +755,7 @@ __metadata:
     minizlib: "npm:^3.0.1"
     mkdirp: "npm:^3.0.1"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/d4679609bb2a9b48eeaf84632b6d844128d2412b95b6de07d53d8ee8baf4ca0857c9331dfa510390a0727b550fd543d4d1a10995ad86cdf078423fbb8d99831d
+  checksum: 10c0/2f7a554817cca8e3068fe1c40cd979b60a13ec256515b9b4a88dad01c513caec20babb9ed34fb43049634d5a34f60f7778b732f93434cb5307538bc366eeb9cc
   languageName: node
   linkType: hard
 

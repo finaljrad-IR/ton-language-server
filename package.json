@@ -888,5 +888,37 @@
                 }
             }
         ]
+    },
+    "resolutions": {
+        "fast-uri@npm:^3.0.1": "https://patch.socket.dev/patch/npm/fast-uri/3.1.0/34aa579a-b87a-4c07-a837-ab473a64026e/a49fa9a6-777a-4f9c-a94e-688bfebf0bd1/fast-uri-3.1.0.tgz",
+        "flatted@npm:^3.2.9": "https://patch.socket.dev/patch/npm/flatted/3.3.3/3e2d8f1e-d0b8-4c53-89ec-0984af20821c/bbacfc19-b3cc-48b1-9b6e-d32b49d0d669/flatted-3.3.3.tgz",
+        "flatted@npm:^3.3.3": "https://patch.socket.dev/patch/npm/flatted/3.3.3/3e2d8f1e-d0b8-4c53-89ec-0984af20821c/bbacfc19-b3cc-48b1-9b6e-d32b49d0d669/flatted-3.3.3.tgz",
+        "form-data@npm:^4.0.0": "https://patch.socket.dev/patch/npm/form-data/4.0.4/87bacc84-d9b2-4cb3-b19d-6cfeb9b55df0/d3b65a2c-a8e1-4ac7-901a-2f92ca994bf1/form-data-4.0.4.tgz",
+        "handlebars@npm:^4.7.8": "https://patch.socket.dev/patch/npm/handlebars/4.7.8/42c8180b-31ae-4956-bc27-4520650ec365/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz",
+        "jws@npm:^3.2.2": "https://patch.socket.dev/patch/npm/jws/3.2.2/7860a8ba-149d-4910-a2e0-d74d34691482/5cf53a29-4f18-4d9c-8a32-13cc6a195d85/jws-3.2.2.tgz",
+        "linkify-it@npm:^5.0.0": "https://patch.socket.dev/patch/npm/linkify-it/5.0.0/4f5c73e8-a523-497e-9365-c7932bc62af8/adeebe3c-76d2-48c0-a241-cf17119b115d/linkify-it-5.0.0.tgz",
+        "lodash@npm:^4.17.21": "https://patch.socket.dev/patch/npm/lodash/4.17.21/d4565649-d372-40aa-be26-941f09956d10/dbf4fa62-11db-41aa-aaea-d3eb8d39ff21/lodash-4.17.21.tgz",
+        "minimatch@npm:^10.1.1": "https://patch.socket.dev/patch/npm/minimatch/10.1.1/6e03049f-46a9-4be9-90bd-5d5db83c149f/a8d2a9e9-6c9b-424f-af2f-a8016e9940ac/minimatch-10.1.1.tgz",
+        "minimatch@npm:^9.0.3 || ^10.0.1": "https://patch.socket.dev/patch/npm/minimatch/10.1.1/6e03049f-46a9-4be9-90bd-5d5db83c149f/a8d2a9e9-6c9b-424f-af2f-a8016e9940ac/minimatch-10.1.1.tgz",
+        "minimatch@npm:^3.0.3": "https://patch.socket.dev/patch/npm/minimatch/3.1.2/648b45a7-559f-44ec-9f4e-d64ff967ac8f/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz",
+        "minimatch@npm:^3.0.4": "https://patch.socket.dev/patch/npm/minimatch/3.1.2/648b45a7-559f-44ec-9f4e-d64ff967ac8f/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz",
+        "minimatch@npm:^3.1.1": "https://patch.socket.dev/patch/npm/minimatch/3.1.2/648b45a7-559f-44ec-9f4e-d64ff967ac8f/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz",
+        "minimatch@npm:^3.1.2": "https://patch.socket.dev/patch/npm/minimatch/3.1.2/648b45a7-559f-44ec-9f4e-d64ff967ac8f/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz",
+        "minimatch@npm:^5.0.1": "https://patch.socket.dev/patch/npm/minimatch/5.1.6/e7237825-b45a-4ecd-917c-5d8c860df158/892e3b4d-9a09-4bf1-ab83-4ed44e40bd77/minimatch-5.1.6.tgz",
+        "minimatch@npm:^5.1.0": "https://patch.socket.dev/patch/npm/minimatch/5.1.6/e7237825-b45a-4ecd-917c-5d8c860df158/892e3b4d-9a09-4bf1-ab83-4ed44e40bd77/minimatch-5.1.6.tgz",
+        "minimatch@npm:^5.1.6": "https://patch.socket.dev/patch/npm/minimatch/5.1.6/e7237825-b45a-4ecd-917c-5d8c860df158/892e3b4d-9a09-4bf1-ab83-4ed44e40bd77/minimatch-5.1.6.tgz",
+        "minimatch@npm:^9.0.3": "https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz",
+        "minimatch@npm:^9.0.4": "https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz",
+        "minimatch@npm:^9.0.5": "https://patch.socket.dev/patch/npm/minimatch/9.0.5/ee0a4c0c-8c0d-4007-a5b7-8c4664859049/1f725918-7282-4d91-99f2-fd210fc5d1e3/minimatch-9.0.5.tgz",
+        "picomatch@npm:^2.0.4": "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz",
+        "picomatch@npm:^2.2.1": "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz",
+        "picomatch@npm:^2.2.3": "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz",
+        "picomatch@npm:^2.3.1": "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz",
+        "picomatch@npm:^4.0.2": "https://patch.socket.dev/patch/npm/picomatch/4.0.3/46194edb-7809-4a91-a57b-a4fa16c10f90/b28795c3-f3f7-4890-9035-8d11b877ec4e/picomatch-4.0.3.tgz",
+        "picomatch@npm:^4.0.3": "https://patch.socket.dev/patch/npm/picomatch/4.0.3/46194edb-7809-4a91-a57b-a4fa16c10f90/b28795c3-f3f7-4890-9035-8d11b877ec4e/picomatch-4.0.3.tgz",
+        "serialize-javascript@npm:^6.0.2": "https://patch.socket.dev/patch/npm/serialize-javascript/6.0.2/46436049-5f79-4d21-8450-7856bc28a457/297b20b0-abd1-4377-ad96-ddb21c31fbd4/serialize-javascript-6.0.2.tgz",
+        "shell-quote@npm:1.8.3": "https://patch.socket.dev/patch/npm/shell-quote/1.8.3/65a8a56b-7c33-4cf6-9cc6-c6ecc728ad72/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz",
+        "tar@npm:^7.4.3": "https://patch.socket.dev/patch/npm/tar/7.5.1/d1871002-b272-450a-9d76-1d1cae98e450/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz",
+        "tmp@npm:^0.2.3": "https://patch.socket.dev/patch/npm/tmp/0.2.5/26825483-38d1-401e-81c7-c5064401035a/c78340d6-082c-4b5a-9e99-23ac31d2dbf7/tmp-0.2.5.tgz"
     }
 }
